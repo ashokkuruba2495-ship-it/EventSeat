@@ -2,7 +2,7 @@
 import { useState } from "react";
 import "./Auth.css";
 
-const API = "http://localhost:8080/api/auth";
+const API = `${import.meta.env.VITE_API_BASE_URL || "http://localhost:8080"}/api/auth`;
 
 export default function Auth({
   onSuccess,
