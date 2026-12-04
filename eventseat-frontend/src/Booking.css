@@ -1,0 +1,143 @@
+
+.booking-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  background: #101329bb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.booking-card {
+  background: white;
+  width: 100%;
+  max-width: 440px;
+  padding: 35px;
+  border-radius: 18px;
+  position: relative;
+  box-shadow: 0 20px 70px #0003;
+}
+
+.booking-close {
+  position: absolute;
+  right: 18px;
+  top: 12px;
+  border: none;
+  background: none;
+  font-size: 28px;
+  color: #788397;
+}
+
+.booking-label {
+  color: #635bdb;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.booking-card h2 {
+  margin: 15px 0 8px;
+  font-size: 25px;
+}
+
+.booking-venue {
+  color: #788397;
+  margin-bottom: 25px;
+}
+
+.seat-info {
+  display: flex;
+  justify-content: space-between;
+  padding: 16px;
+  background: #f4f3ff;
+  border-radius: 10px;
+  margin-bottom: 22px;
+}
+
+.seat-info strong {
+  color: #635bdb;
+}
+
+.booking-card label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.booking-card input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dddfea;
+  border-radius: 9px;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.booking-submit {
+  width: 100%;
+  padding: 14px;
+  background: #635bdb;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-weight: 700;
+}
+
+.booking-submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.booking-error {
+  color: #c0392b;
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+.booking-note {
+  margin-top: 18px;
+  font-size: 12px;
+  color: #8992a3;
+  line-height: 1.5;
+}
+
+.hold-success {
+  text-align: center;
+}
+
+.success-icon {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #e5f8ec;
+  color: #219653;
+  font-size: 30px;
+  display: grid;
+  place-items: center;
+  margin: 20px auto;
+}
+
+.hold-success h3 {
+  margin-bottom: 10px;
+}
+
+.hold-success > p {
+  color: #788397;
+  font-size: 14px;
+}
+
+.hold-details {
+  text-align: left;
+  background: #f7f8fc;
+  padding: 16px;
+  border-radius: 10px;
+  margin: 20px 0;
+  overflow-wrap: anywhere;
+}
+
+.hold-details p {
+  margin: 9px 0;
+  font-size: 13px;
+}

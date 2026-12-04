@@ -1,0 +1,21 @@
+# Frontend
+node_modules/
+dist/
+*.local
+
+# Backend
+**/target/
+**/.env
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.properties
+
+# Logs and IDE files
+*.log
+.vscode/
+.idea/
+.DS_Store
